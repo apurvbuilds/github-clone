@@ -3,7 +3,7 @@
 .env.*.local
 gitea/gitea
 gitea/data
-gitea/custom
+
 gitea/node_modules
 mcp/.venv
 mcp/**/__pycache__

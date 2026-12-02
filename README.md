@@ -13,7 +13,7 @@ From this directory:
 sh scripts/start.sh
 ```
 
-The script generates the SVG assets Vite imports, builds Gitea if needed, creates the demo account, writes `.env.local`, and starts both servers.
+The script generates the SVG assets Vite imports, builds Gitea if needed, writes `gitea/custom/conf/app.ini` from the example, creates the demo account, writes `.env.local`, and starts both servers.
 
 | | |
 | --- | --- |

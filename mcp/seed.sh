@@ -55,7 +55,7 @@ elif row[0] != digest or row[1] != scopes:
 con.commit()
 PY
 
-ENV_FILE="$ROOT/.env.local"
+ENV_FILE="$ROOT/../.env.local"
 if [ ! -f "$ENV_FILE" ] || ! grep -q '^GITEA_TOKEN=.\+' "$ENV_FILE"; then
   cat > "$ENV_FILE" <<EOF
 GITEA_URL=http://127.0.0.1:3000

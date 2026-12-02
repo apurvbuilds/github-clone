@@ -15,7 +15,10 @@ if [ ! -x gitea/gitea ]; then
   make -C gitea build
 fi
 
-sh mcp/seed.sh
+mkdir -p gitea/custom/conf gitea/data
+if [ ! -f gitea/custom/conf/app.ini ]; then
+  cp gitea/custom/conf/app.example.ini gitea/custom/conf/app.ini
+fi
 
 if [ -f mcp/uv.lock ]; then
   (cd mcp && uv sync --locked)
