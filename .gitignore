@@ -5,7 +5,6 @@ gitea/gitea
 gitea/data
 gitea/custom
 gitea/node_modules
-gitea/public/assets
 mcp/.venv
 mcp/**/__pycache__
 mcp/*.sqlite

@@ -5,6 +5,11 @@ set -eu
 ROOT=$(CDPATH= cd -- "$(dirname "$0")/.." && pwd)
 cd "$ROOT"
 
+if [ ! -f gitea/public/assets/img/svg/gitea-empty-checkbox.svg ]; then
+  echo "Generating SVG assets..."
+  make -C gitea svg
+fi
+
 if [ ! -x gitea/gitea ]; then
   echo "Building Gitea..."
   make -C gitea build
