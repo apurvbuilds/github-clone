@@ -1,0 +1,5 @@
+[project]
+name = "gitea-agent-watch"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.26,<2", "httpx>=0.28,<1", "uvicorn>=0.35,<1"]

@@ -1,0 +1,14 @@
+{
+  "name": "gitia-demo-mcp-demo",
+  "version": "0.2.0",
+  "description": "Read Gitea repositories and create durable agent subscriptions for pull requests, issues and CI.",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Gitia Demo, MCP Demo",
+    "shortDescription": "Read Gitea and manage agent subscriptions",
+    "defaultPrompt": [
+      "List my repositories and open pull requests.",
+      "Create a watcher for new pull requests."
+    ]
+  }
+}

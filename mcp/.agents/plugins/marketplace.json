@@ -1,0 +1,20 @@
+{
+  "name": "gitia-local",
+  "interface": {
+    "displayName": "Gitia Local"
+  },
+  "plugins": [
+    {
+      "name": "gitia-demo-mcp-demo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/gitia-demo-mcp-demo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

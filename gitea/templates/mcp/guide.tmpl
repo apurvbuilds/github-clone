@@ -1,0 +1,7 @@
+{{template "base/head" .}}
+<div role="main" aria-label="{{.Title}}" class="page-content">
+	<article class="ui text container markup tw-py-6">
+		{{ctx.RenderUtils.MarkdownToHtml .Guide}}
+	</article>
+</div>
+{{template "base/footer" .}}
